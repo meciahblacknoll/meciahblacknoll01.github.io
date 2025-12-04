@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photos + Resume | Meciah Blacknoll</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="nav-content">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="headshot-resume.html" class="nav-link active">Photos + Resume</a>
+        </div>
+    </nav>
+
+    <!-- Downloads Section -->
+    <section class="download-bar">
+        <div class="download-buttons">
+            <a href="headshot.pdf" class="download-btn" download>Download Headshot</a>
+            <a href="resume.pdf" class="download-btn" download>Download Resume</a>
+        </div>
+    </section>
+
+    <!-- Production Photos Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2>Production Photos</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="DSC_0208.JPG" alt="Meciah Blacknoll - Production Photo" class="gallery-img">
+                </div>
+                <div class="gallery-item">
+                    <img src="54429415890_d136415a38_o.jpg" alt="Meciah Blacknoll - Production Photo" class="gallery-img">
+                </div>
+                <div class="gallery-item">
+                    <img src="54428186667_136ef14c33_o.jpg" alt="Meciah Blacknoll - Production Photo" class="gallery-img">
+                </div>
+                <div class="gallery-item">
+                    <img src="DSC_0422.JPG" alt="Meciah Blacknoll - Ensemble Production Photo" class="gallery-img">
+                </div>
+                <div class="gallery-item">
+                    <img src="DSC_0423.JPG" alt="Meciah Blacknoll - Production Photo" class="gallery-img">
+                </div>
+                <div class="gallery-item">
+                    <img src="54429284973_fdfdb24c1a_o.jpg" alt="Meciah Blacknoll - Production Photo" class="gallery-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> Meciah Blacknoll. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
